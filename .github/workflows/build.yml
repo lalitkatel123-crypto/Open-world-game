@@ -1,6 +1,4 @@
-workflow_dispatch:
-  push:
-    branches: [ main ]
+ ]
 
 jobs:
   build:
@@ -26,7 +24,5 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
-        with:
-          name: open-world-debug-apk
-          path: my-openworld-app/android/app/build/outputs/apk/debug/*.apk
+
           
